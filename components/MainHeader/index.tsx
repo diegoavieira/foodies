@@ -7,13 +7,7 @@ export default function MainHeader() {
   return (
     <header className={classes.header}>
       <Link href="/" className={classes.logo}>
-        <Image
-          src={logoImg.src}
-          alt="A plate with food on it"
-          width={logoImg.width}
-          height={logoImg.height}
-          loading="eager"
-        />
+        <Image src={logoImg} alt="A plate with food on it" priority />
         NextLevel Food
       </Link>
       <nav className={classes.nav}>
