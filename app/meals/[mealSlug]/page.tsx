@@ -1,12 +1,12 @@
-export default async function MealsDetail({params: paramsPromise}: {params: Promise<{slug: string}>}) {
+export default async function MealDetailsPage({params: paramsPromise}: {params: Promise<{mealSlug: string}>}) {
     const params = await paramsPromise;
   return (
     <main>
       <h1 style={{ color: 'white', textAlign: 'center' }}>
-        Welcome to the Meals Detail Page!
+        Welcome to the Meal Details Page!
       </h1>
       <p style={{ color: 'white', textAlign: 'center' }}>
-        You are viewing the meal with slug: {params.slug}
+        You are viewing the meal with mealSlug: {params.mealSlug}
       </p>
     </main>
   );
